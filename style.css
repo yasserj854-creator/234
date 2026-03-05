@@ -1,0 +1,59 @@
+h1{
+font-size: 100px;
+color: #ff7b00;
+text-align: center;
+text-decoration: underline;
+
+}
+
+p{
+    font-size: 50px;
+    color: #ffffff;
+}
+ul
+{
+    font-size: 50px;
+
+}
+h2{
+    text-align: center;
+    font-size: 50px;
+}
+.c
+{
+display: flex;
+justify-content: center;
+}
+.r
+{
+  display: flex;
+  flex: 1;
+  justify-content: center;
+  
+    
+}
+.l
+{
+display: flex;
+  flex: 1;
+  justify-content: center;
+
+
+}
+h3{
+    text-align: center;
+    font-size: 50px;
+    color: #6e4a05;
+}
+.s
+{
+    width: 100px;
+}
+body
+{
+background: linear-gradient(to right,rgb(250, 136, 7),rgb(225, 229, 233));
+
+}
+li{
+    color: #ffffff;
+}
